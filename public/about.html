@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About CTC - Campus Complaint Tracker</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Navigation Header -->
+    <nav class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-brand">
+          <h1>CTC</h1>
+          <p>Complaint Tracker Companion</p>
+        </div>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/about.html" class="active">About</a></li>
+          <li><a href="/student-login.html" class="btn-primary">Student Login</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-hero">
+      <div class="container">
+        <h1>About CTC</h1>
+        <p>Creating Safe Spaces for Student Voices</p>
+      </div>
+    </section>
+
+    <!-- Mission Statement -->
+    <section class="about-content">
+      <div class="container">
+        <div class="content-section">
+          <h2>Our Mission</h2>
+          <p id="missionText">
+            To provide a confidential, transparent, and secure platform where students can report campus issues without fear, ensuring their concerns are heard, tracked, and addressed promptly.
+          </p>
+        </div>
+
+        <div class="content-section">
+          <h2>The Problem We Solve</h2>
+          <p id="problemText">
+            Students often face challenges in reporting issues due to fear of retaliation, lack of clear processes, or concerns about confidentiality. CTC addresses these challenges by providing an anonymous, organized reporting system.
+          </p>
+        </div>
+
+        <div class="content-section">
+          <h2>Our Solution</h2>
+          <p id="solutionText">
+            CTC is a comprehensive platform that enables:
+          </p>
+          <ul class="solution-list">
+            <li>Anonymous complaint submission with optional enrollment verification</li>
+            <li>Real-time status tracking and admin responses</li>
+            <li>Categorized complaint management for efficient resolution</li>
+            <li>Data-driven insights for campus administration</li>
+            <li>Secure, confidential communication channels</li>
+          </ul>
+        </div>
+
+        <div class="content-section">
+          <h2>Team</h2>
+          <div id="teamContainer" class="team-grid">
+            <!-- Team members will be loaded here -->
+          </div>
+          <button id="editTeamBtn" class="btn-secondary" style="display: none;">Edit Team</button>
+        </div>
+
+        <div class="content-section">
+          <h2>Technology</h2>
+          <p>Built with modern technologies for security, performance, and reliability:</p>
+          <ul class="tech-list">
+            <li>Frontend: HTML, CSS, JavaScript (Vanilla)</li>
+            <li>Backend: Supabase (PostgreSQL Database + Auth)</li>
+            <li>Security: Row Level Security (RLS), Encrypted Communications</li>
+            <li>Hosting: Cloud-based, Scalable Infrastructure</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Campus Complaint Tracker. All rights reserved.</p>
+        <p>Empowering students to speak up safely.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="scripts/supabase-config.js"></script>
+  <script src="scripts/about.js"></script>
+</body>
+</html>

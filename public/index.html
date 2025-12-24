@@ -1,0 +1,123 @@
+<!-- update navbar to include admin and owner login links -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CTC - Campus Complaint Tracker</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Navigation Header -->
+    <nav class="navbar">
+      <div class="navbar-container">
+        <div class="navbar-brand">
+          <h1>CTC</h1>
+          <p>Complaint Tracker Companion</p>
+        </div>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/student-login.html" class="btn-primary">Student Login</a></li>
+          <li><a href="/admin-login.html" class="nav-text">Admin</a></li>
+          <li><a href="/owner-login.html" class="nav-text">Owner</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Your Voice Matters</h1>
+        <p>A safe platform for campus complaints without fear or judgment</p>
+        <a href="/student-login.html" class="btn-primary-lg">Report Now</a>
+      </div>
+    </section>
+
+    <!-- Problem Statement -->
+    <section class="problem-section">
+      <div class="container">
+        <h2>The Problem</h2>
+        <div class="problem-grid">
+          <div class="problem-card">
+            <span class="icon">😟</span>
+            <h3>Students Feel Unheard</h3>
+            <p>Campus issues go unaddressed, leaving students frustrated</p>
+          </div>
+          <div class="problem-card">
+            <span class="icon">🔒</span>
+            <h3>Fear of Retaliation</h3>
+            <p>Students fear consequences when raising concerns</p>
+          </div>
+          <div class="problem-card">
+            <span class="icon">❌</span>
+            <h3>No Clear Process</h3>
+            <p>Informal reporting leads to lost complaints and no follow-up</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section class="solution-section">
+      <div class="container">
+        <h2>Our Solution</h2>
+        <p class="solution-text">CTC provides a confidential, organized platform for students to report campus issues with guaranteed anonymity and transparent tracking.</p>
+        <div class="solution-features">
+          <div class="feature">
+            <span class="feature-icon">🛡️</span>
+            <h3>Confidential</h3>
+            <p>Your identity is protected</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">📊</span>
+            <h3>Transparent</h3>
+            <p>Track your complaint status in real-time</p>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">⚡</span>
+            <h3>Fast Response</h3>
+            <p>Quick administration and resolution</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <h2>Our Impact</h2>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" id="stat-total">0</div>
+            <p>Total Complaints</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-resolved">0</div>
+            <p>Resolved</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-pending">0</div>
+            <p>Under Review</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" id="stat-response-rate">0%</div>
+            <p>Admin Response Rate</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Campus Complaint Tracker. All rights reserved.</p>
+        <p>Empowering students to speak up safely.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="scripts/index.js"></script>
+</body>
+</html>

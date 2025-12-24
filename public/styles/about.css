@@ -1,0 +1,120 @@
+/* About Page Styles */
+.about-hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  padding: 4rem var(--spacing-lg);
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.about-content {
+  padding: 4rem var(--spacing-lg);
+}
+
+.content-section {
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.content-section h2 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.content-section p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+}
+
+.solution-list,
+.tech-list {
+  list-style: none;
+  padding: var(--spacing-lg);
+  background-color: var(--surface);
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--primary-light);
+}
+
+.solution-list li,
+.tech-list li {
+  padding: var(--spacing-sm) 0;
+  color: var(--text-secondary);
+}
+
+.solution-list li:before {
+  content: "✓ ";
+  color: var(--success);
+  font-weight: 700;
+  margin-right: var(--spacing-sm);
+}
+
+.tech-list li:before {
+  content: "• ";
+  color: var(--primary);
+  font-weight: 700;
+  margin-right: var(--spacing-sm);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+}
+
+.team-card {
+  background-color: white;
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+}
+
+.team-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin: 0 auto var(--spacing-md);
+}
+
+.team-card h3 {
+  margin: var(--spacing-md) 0 var(--spacing-sm);
+  color: var(--text-primary);
+}
+
+.team-role {
+  color: var(--primary);
+  font-weight: 600;
+  margin: var(--spacing-sm) 0;
+}
+
+.team-email {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: var(--spacing-sm) 0;
+}

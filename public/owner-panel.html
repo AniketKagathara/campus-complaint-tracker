@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Panel - CTC</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/dashboard.css">
+  <link rel="stylesheet" href="styles/owner-panel.css">
+</head>
+<body>
+  <div id="app" class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>CTC Owner</h2>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" data-page="dashboard" class="nav-item active">
+          <span>🎛️</span> Dashboard
+        </a>
+        <a href="#" data-page="settings" class="nav-item">
+          <span>⚙️</span> Settings
+        </a>
+        <a href="#" data-page="admins" class="nav-item">
+          <span>👨‍💼</span> Admin Users
+        </a>
+        <a href="#" data-page="about" class="nav-item">
+          <span>ℹ️</span> About Content
+        </a>
+        <a href="#" data-page="analytics" class="nav-item">
+          <span>📊</span> System Analytics
+        </a>
+      </nav>
+      <button id="logoutBtn" class="btn-danger sidebar-logout">Logout</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="dashboard-header">
+        <h1>Owner Control Panel</h1>
+        <div class="header-actions">
+          <span>System Administrator</span>
+        </div>
+      </header>
+
+      <!-- Dashboard Page -->
+      <div id="dashboard-page" class="page active">
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="stat-icon">👥</span>
+            <div>
+              <p class="stat-label">Total Users</p>
+              <p class="stat-value" id="totalUsers">150</p>
+            </div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-icon">📋</span>
+            <div>
+              <p class="stat-label">Total Complaints</p>
+              <p class="stat-value" id="systemComplaints">89</p>
+            </div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-icon">✅</span>
+            <div>
+              <p class="stat-label">Resolved Rate</p>
+              <p class="stat-value" id="resolveRate">82%</p>
+            </div>
+          </div>
+          <div class="stat-box">
+            <span class="stat-icon">👨‍⚖️</span>
+            <div>
+              <p class="stat-label">Active Admins</p>
+              <p class="stat-value" id="activeAdmins">5</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-row">
+          <section class="owner-section">
+            <h2>System Health</h2>
+            <div class="health-list">
+              <div class="health-item">
+                <span class="health-icon">✓</span>
+                <span>Database: Healthy</span>
+              </div>
+              <div class="health-item">
+                <span class="health-icon">✓</span>
+                <span>Auth Service: Operational</span>
+              </div>
+              <div class="health-item">
+                <span class="health-icon">✓</span>
+                <span>File Storage: Operational</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="owner-section">
+            <h2>Quick Actions</h2>
+            <div class="quick-actions">
+              <button class="btn-secondary">System Backup</button>
+              <button class="btn-secondary">Clear Cache</button>
+              <button class="btn-secondary">View Logs</button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Settings Page -->
+      <div id="settings-page" class="page">
+        <h2>System Settings</h2>
+        <form id="settingsForm" class="settings-form">
+          <fieldset>
+            <legend>Platform Configuration</legend>
+            <div class="form-group">
+              <label for="platformName">Platform Name</label>
+              <input type="text" id="platformName" value="Campus Complaint Tracker" required>
+            </div>
+
+            <div class="form-group">
+              <label for="collegeName">College/University Name</label>
+              <input type="text" id="collegeName" placeholder="Enter institution name">
+            </div>
+
+            <div class="form-group">
+              <label for="adminEmail">Admin Contact Email</label>
+              <input type="email" id="adminEmail" placeholder="admin@college.edu">
+            </div>
+
+            <div class="form-group">
+              <label for="supportPhone">Support Phone Number</label>
+              <input type="tel" id="supportPhone" placeholder="+91-XXXX-XXXX-XXXX">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Email Configuration</legend>
+            <div class="form-group">
+              <label for="emailProvider">Email Provider</label>
+              <select id="emailProvider">
+                <option>Gmail SMTP</option>
+                <option>Custom SMTP</option>
+                <option>SendGrid</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="emailFrom">Email From Address</label>
+              <input type="email" id="emailFrom" placeholder="no-reply@ctc.edu">
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn-primary-full">Save Settings</button>
+        </form>
+      </div>
+
+      <!-- Admin Management Page -->
+      <div id="admins-page" class="page">
+        <h2>Manage Admin Users</h2>
+        <button id="addAdminBtn" class="btn-secondary">Add New Admin</button>
+
+        <div class="admin-list">
+          <div class="admin-card">
+            <h3>Rajesh Kumar</h3>
+            <p>Email: rajesh@college.edu</p>
+            <p>Department: Student Affairs</p>
+            <p>Status: <span class="status-active">Active</span></p>
+            <div class="admin-actions">
+              <button class="btn-secondary">Edit</button>
+              <button class="btn-danger">Remove</button>
+            </div>
+          </div>
+
+          <div class="admin-card">
+            <h3>Priya Sharma</h3>
+            <p>Email: priya@college.edu</p>
+            <p>Department: Administration</p>
+            <p>Status: <span class="status-active">Active</span></p>
+            <div class="admin-actions">
+              <button class="btn-secondary">Edit</button>
+              <button class="btn-danger">Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add Admin Modal -->
+        <div id="addAdminModal" class="modal hidden">
+          <div class="modal-content">
+            <h3>Add New Admin</h3>
+            <form id="addAdminForm">
+              <div class="form-group">
+                <label for="adminFullName">Full Name</label>
+                <input type="text" id="adminFullName" required>
+              </div>
+
+              <div class="form-group">
+                <label for="adminUserName">Username</label>
+                <input type="text" id="adminUserName" required>
+              </div>
+
+              <div class="form-group">
+                <label for="adminEmailInput">Email</label>
+                <input type="email" id="adminEmailInput" required>
+              </div>
+
+              <div class="form-group">
+                <label for="adminDept">Department</label>
+                <input type="text" id="adminDept">
+              </div>
+
+              <div class="form-group">
+                <label for="adminPass">Password</label>
+                <input type="password" id="adminPass" required>
+              </div>
+
+              <div class="modal-actions">
+                <button type="submit" class="btn-primary-full">Create Admin</button>
+                <button type="button" class="btn-secondary" onclick="closeAddAdminModal()">Cancel</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Content Page -->
+      <div id="about-page" class="page">
+        <h2>Edit About Page Content</h2>
+        <form id="aboutForm" class="about-form">
+          <div class="form-group">
+            <label for="missionEdit">Mission Statement</label>
+            <textarea id="missionEdit" rows="4"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="problemEdit">Problem Statement</label>
+            <textarea id="problemEdit" rows="4"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="solutionEdit">Solution Description</label>
+            <textarea id="solutionEdit" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary-full">Update Content</button>
+        </form>
+      </div>
+
+      <!-- Analytics Page -->
+      <div id="analytics-page" class="page">
+        <h2>System Analytics</h2>
+        <div class="analytics-grid">
+          <div class="analytics-card">
+            <h3>User Growth</h3>
+            <div class="chart-placeholder">
+              <p>Monthly active users trending upward</p>
+            </div>
+          </div>
+
+          <div class="analytics-card">
+            <h3>Complaint Trends</h3>
+            <div class="chart-placeholder">
+              <p>Peak complaints on Mondays & Tuesdays</p>
+            </div>
+          </div>
+
+          <div class="analytics-card">
+            <h3>Resolution Time</h3>
+            <div class="chart-placeholder">
+              <p>Average: 3.2 days</p>
+            </div>
+          </div>
+
+          <div class="analytics-card">
+            <h3>Category Distribution</h3>
+            <div class="chart-placeholder">
+              <p>Infrastructure: 35% | Cleanliness: 30% | Others: 35%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="scripts/owner-panel.js"></script>
+</body>
+</html>
